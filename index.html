@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><title>Haneena V P | Data Analyst &amp; Data Scientist Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Haneena V P – Data Analyst, MIS Executive and Statistician based in Kozhikode, Kerala. Power BI, SQL, Python, Excel, SPSS.">
+<link rel="icon" href="haneena.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0a09;--bg2:#151210;--bg3:#1e1a16;--text1:#faf7f2;--text2:#8a7f74;--text3:#6b6058;--accent:#e8c97e;--ar:232,201,126;--border:rgba(232,201,126,.2);--nav:rgba(12,10,9,.96)}
+:root[data-theme=light]{--bg:#faf8f4;--bg2:#f0ede6;--bg3:#e8e3d9;--text1:#1a1612;--text2:#4a4035;--text3:#7a6f60;--accent:#8a6a1a;--ar:138,106,26;--border:rgba(138,106,26,.25);--nav:rgba(250,248,244,.98)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text1);line-height:1.65;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--nav);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:.8rem 2rem}
+.logo{font-weight:800;letter-spacing:1px;color:var(--accent)}
+.links{display:flex;gap:1.3rem;font-size:13px;color:var(--text2);flex-wrap:wrap}.links a:hover{color:var(--accent)}
+button.t{background:none;border:1px solid var(--border);color:var(--accent);border-radius:20px;padding:.3rem .8rem;cursor:pointer;font:inherit;font-size:12px}
+section{max-width:960px;margin:0 auto;padding:4.5rem 2rem 1rem}
+.tag{font-size:12px;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:.5rem}
+h2{font-size:1.9rem;font-weight:800;margin-bottom:1.5rem}h2 em{color:var(--accent);font-style:normal}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-top:6rem}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;font-weight:800;margin:.4rem 0 1rem}.hero h1 span{color:var(--accent)}
+.hero p{color:var(--text2);max-width:520px}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--border);border-radius:20px;padding:.25rem .9rem;font-size:12px;color:var(--accent);background:rgba(var(--ar),.08)}
+.badge i{width:8px;height:8px;background:#4ade80;border-radius:50%}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.6rem 0}
+.btn{padding:.65rem 1.3rem;border-radius:8px;font-size:14px;font-weight:600;border:1px solid var(--accent);color:var(--accent)}
+.btn.p{background:var(--accent);color:var(--bg)}.btn:hover{opacity:.85}
+.photo{width:210px;aspect-ratio:35/45;border:2px solid var(--accent);border-radius:10px;overflow:hidden;box-shadow:0 0 40px rgba(var(--ar),.18);flex-shrink:0}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.stats{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:1rem}.stats b{display:block;font-size:1.6rem;color:var(--accent)}.stats span{font-size:12px;color:var(--text2)}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:1.4rem}
+.about p{color:var(--text2);margin-bottom:1rem}
+.tl{border-left:2px solid var(--border);padding-left:1.4rem;display:grid;gap:1.4rem}
+.tl h3{font-size:1.05rem}.tl .m{font-size:12px;color:var(--accent);margin-bottom:.4rem}.tl li{color:var(--text2);font-size:14px;margin-left:1rem;margin-bottom:.25rem}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.sk h4{color:var(--accent);font-size:13px;letter-spacing:1px;text-transform:uppercase;margin-bottom:.7rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}.chips span{font-size:12px;border:1px solid var(--border);background:var(--bg3);border-radius:6px;padding:.2rem .6rem;color:var(--text1)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+.proj{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.thumb{height:160px;background:linear-gradient(135deg,var(--bg3),var(--bg2));border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:center}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top}.thumb svg{width:120px;height:120px}
+.pb{padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}.pb h3{font-size:1.05rem}.pb p{font-size:13.5px;color:var(--text2)}
+.pb .l{margin-top:auto;display:flex;gap:.6rem;flex-wrap:wrap;padding-top:.5rem}.pb .l a{font-size:12.5px;font-weight:600;color:var(--accent);border:1px solid var(--border);border-radius:6px;padding:.3rem .7rem}.pb .l a:hover{background:rgba(var(--ar),.12)}
+.cert,.srv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}.srv h4,.cert h4{margin-bottom:.4rem}.srv p,.cert p{font-size:13.5px;color:var(--text2)}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}.ct small{display:block;color:var(--text3);font-size:11px;letter-spacing:1px;text-transform:uppercase}.ct a{color:var(--accent);word-break:break-all}
+footer{text-align:center;color:var(--text3);font-size:12px;padding:3rem 1rem;border-top:1px solid var(--border);margin-top:3rem}
+@media(max-width:720px){.links{display:none}.hero{flex-direction:column-reverse;text-align:center;align-items:center}.btns,.stats{justify-content:center}}
+</style></head>
+<body>
+<nav><a class="logo" href="#home">HANEENA V P</a>
+<div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<button class="t" id="tg">☀ / ☾</button></nav>
+
+<section class="hero" id="home"><div>
+<span class="badge"><i></i>Open to Work</span>
+<h1>Haneena <span>V P</span></h1>
+<div class="tag">Data Analyst · Data Scientist · MIS Executive · Statistician</div>
+<p>I turn healthcare and socio-economic data into clear, actionable insights. Actively looking for opportunities as a Data Analyst, Data Scientist, MIS Executive or Statistician — let's connect.</p>
+<div class="btns"><a class="btn p" href="#projects">View Projects →</a><a class="btn" href="#contact">Contact Me</a><a class="btn" href="resume.pdf" download>Download Resume</a></div>
+<div class="stats"><div><b>6+</b><span>Projects</span></div><div><b>8+</b><span>Tools &amp; Software</span></div><div><b>~2 yrs</b><span>Analytics Experience</span></div></div>
+</div><div class="photo"><img src="haneena-passport.jpg" alt="Haneena V P"></div></section>
+
+<section id="about" class="about"><div class="tag">About Me</div><h2>I Transform Data Into <em>Decisions</em></h2>
+<div class="card"><p>I'm a Data Analyst with nearly 2 years of experience in data cleaning, statistical analysis, dashboard development and reporting on large-scale healthcare and socio-economic datasets. At ICMR-NCDIR I analysed national cancer registry data, validated records from multiple registries and ran Age-Period-Cohort analysis.</p>
+<p style="margin:0">I build interactive dashboards in Power BI, models in Python and queries in SQL, and I enjoy turning complex numbers into simple insights for decision-makers.</p></div>
+<div class="card" style="margin-top:1rem"><b>Master of Statistics</b> — St Joseph's College Devagiri, Calicut · 2021–2023 · CGPA 4.16/5<br><b>Bachelor of Mathematics</b> — Malabar Christian College, Calicut · 2018–2021 · First Class, 75.70%</div></section>
+
+<section id="experience"><div class="tag">Experience</div><h2>Where I've <em>Worked</em></h2><div class="tl">
+<div><h3>Freelance Advanced Excel Trainer — Beat Education</h3><div class="m">Part-time</div><ul><li>Teach Advanced Excel, dashboards and Power BI concepts to students through hands-on sessions and real datasets.</li><li>Teaching regularly keeps my own analysis skills sharp and helps me explain data clearly to non-technical audiences.</li></ul></div>
+<div><h3>Statistician — ICMR-NCDIR (Indian Council of Medical Research), Bangalore</h3><div class="m">Sep 2024 – Sep 2025</div><ul><li>Analysed large-scale cancer registry data to identify trends and support research teams.</li><li>Performed urban-rural analysis of cancer incidence across population groups.</li><li>Forecast population growth using the difference-proportions method.</li><li>Validated cancer incidence data from multiple registries across India.</li><li>Conducted Age-Period-Cohort (APC) analysis on age-specific incidence rates.</li><li>Developed statistical reports and visualizations for research teams.</li></ul></div>
+<div><h3>Research Associate Trainee — CIGI, Calicut</h3><div class="m">Mar 2024 – Sep 2024</div><ul><li>Cleaned and prepared datasets with Python in Google Colab; ran socio-economic analyses in Python and Excel.</li><li>Contributed to “Case Study of Nayanavallappu” and “Standardisation of RIASEC Model”.</li></ul></div>
+<div><h3>Data Science Intern — ICT Academy of Kerala</h3><div class="m">Jul 2023 – Jan 2024</div><ul><li>Applied regression, clustering and machine-learning algorithms to find patterns and make predictions.</li><li>Built data visualizations to communicate insights.</li></ul></div></div></section>
+
+<section id="skills"><div class="tag">My Skills</div><h2>Technical <em>Toolkit</em></h2><div class="sk">
+<div class="card"><h4>Programming &amp; Databases</h4><div class="chips"><span>Python</span><span>SQL / MySQL</span><span>R</span></div></div>
+<div class="card"><h4>BI &amp; Visualization</h4><div class="chips"><span>Power BI</span><span>DAX</span><span>Tableau</span><span>Advanced Excel</span><span>Star Schema</span><span>KPI Reporting</span></div></div>
+<div class="card"><h4>Statistical Software</h4><div class="chips"><span>SPSS</span><span>STATA</span><span>R</span></div></div>
+<div class="card"><h4>Statistics &amp; Analysis</h4><div class="chips"><span>EDA</span><span>Regression</span><span>Factor Analysis</span><span>Clustering</span><span>Forecasting</span><span>APC Analysis</span><span>Data Quality</span></div></div>
+<div class="card"><h4>Machine Learning</h4><div class="chips"><span>Logistic Regression</span><span>Decision Trees</span><span>Random Forest</span><span>Feature Engineering</span></div></div>
+<div class="card"><h4>Soft Skills</h4><div class="chips"><span>Communication</span><span>Teamwork</span><span>Attention to Detail</span><span>Problem Solving</span></div></div></div></section>
+
+<section id="projects"><div class="tag">Portfolio</div><h2>My <em>Projects</em></h2><div class="pg" id="pg"></div>
+<p style="text-align:center;margin-top:1.5rem"><a class="btn" href="https://github.com/HANEENAVP" target="_blank" rel="noopener">View All Projects on GitHub</a></p></section>
+
+<section id="certs"><div class="tag">Certifications</div><h2>My <em>Credentials</em></h2><div class="cert">
+<div class="card"><h4>Advanced Excel Course</h4><p>Virginia Commonwealth University (VCU), Richmond, USA</p></div>
+<div class="card"><h4>Data Science and Analytics</h4><p>ICT Academy of Kerala in association with KKEM</p></div>
+<div class="card"><h4>Internship Certificate — Data Science &amp; Analytics</h4><p>ICT Academy of Kerala (ICTAK)</p></div></div></section>
+
+<section id="services"><div class="tag">My Services</div><h2>What I <em>Provide</em></h2><div class="srv">
+<div class="card"><h4>Data Analysis &amp; Statistics</h4><p>Trends, patterns and statistical insights that support better decisions.</p></div>
+<div class="card"><h4>Dashboard Development</h4><p>Interactive Power BI, Tableau and Excel dashboards with KPIs and slicers.</p></div>
+<div class="card"><h4>MIS &amp; Reporting</h4><p>Structured, accurate reports that help monitor business performance.</p></div>
+<div class="card"><h4>Data Cleaning &amp; Quality</h4><p>Validating and preparing raw data so analysis is reliable.</p></div>
+<div class="card"><h4>SQL Querying</h4><p>Extracting, filtering and aggregating data from databases.</p></div>
+<div class="card"><h4>Predictive Modelling</h4><p>Classification and regression models built in Python.</p></div></div></section>
+
+<section id="contact"><div class="tag">Contact</div><h2>Get In <em>Touch</em></h2>
+<div class="card" style="margin-bottom:1rem">📌 <b>I am looking for opportunities</b> — all roles involving data analysis, including Data Analyst, Data Scientist, MIS Executive and Statistician positions.</div>
+<div class="ct"><div class="card"><small>Email</small><a href="mailto:haneenavp2000@gmail.com">haneenavp2000@gmail.com</a></div>
+<div class="card"><small>Phone / WhatsApp</small><a href="tel:+919072373239">+91 9072373239</a></div>
+<div class="card"><small>Location</small>Kozhikode, Kerala, India</div>
+<div class="card"><small>LinkedIn</small><a href="https://www.linkedin.com/in/haneena-v-p-8a6713237/" target="_blank" rel="noopener">linkedin.com/in/haneena-v-p-8a6713237</a></div>
+<div class="card"><small>GitHub</small><a href="https://github.com/HANEENAVP" target="_blank" rel="noopener">github.com/HANEENAVP</a></div></div>
+<p class="btns"><a class="btn p" href="https://wa.me/919072373239" target="_blank" rel="noopener">Chat on WhatsApp</a></p></section>
+<footer>© 2026 Haneena V P · Data Analyst · Kozhikode, Kerala</footer>
+
+<script>
+const gh=n=>'https://github.com/HANEENAVP/'+n;
+const ic={
+bars:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4"><path d="M12 88h78M24 88V54M44 88V30M64 88V46M84 88V18"/></svg>',
+tree:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4"><circle cx="50" cy="16" r="9"/><circle cx="24" cy="54" r="9"/><circle cx="76" cy="54" r="9"/><circle cx="12" cy="86" r="7"/><circle cx="36" cy="86" r="7"/><path d="M45 23L29 46M55 23L71 46M20 61l-6 18M28 61l6 18"/></svg>',
+brain:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4"><path d="M10 80h80M10 80V12"/><circle cx="26" cy="62" r="4"/><circle cx="38" cy="54" r="4"/><circle cx="52" cy="40" r="4"/><circle cx="66" cy="34" r="4"/><circle cx="80" cy="22" r="4"/><path d="M14 68L88 18"/></svg>',
+db:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4"><ellipse cx="50" cy="22" rx="32" ry="11"/><path d="M18 22v56c0 6 14 11 32 11s32-5 32-11V22M18 50c0 6 14 11 32 11s32-5 32-11"/></svg>',
+heart:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4"><path d="M6 52h22l10-26 16 50 12-24h28"/></svg>'};
+const P=[
+{t:'Meta Ad Performance Dashboard',d:'Interactive Power BI dashboard for Facebook and Instagram ad campaigns: impressions, clicks, CTR, engagement and conversion rates, budget, trends by age, gender, country, month and ad type, with dynamic-measure slicers.',tags:['Power BI','DAX','KPI Analysis','Dashboard'],img:'meta-dashboard.jpg',pdf:'meta-ad-performance-dashboard.pdf',repo:'Meta-Ad-Performance-Analysis-POWER-BI'},
+{t:'Supermarket Sales Dashboard',d:'Power BI dashboard analysing sales across stores, product categories and regions. Star-schema model with a date table and DAX measures for total sales, growth and category share; customer demographics and purchase patterns.',tags:['Power BI','DAX','Data Modelling'],img:'cover-supermarket.jpg',repo:'CODTECH-IT-SOLUTION-POWER-BI-TASKS'},
+{t:'Credit Score Classification',d:'Predicts Good / Standard / Poor credit scores from 100,000 records. EDA, outlier handling, SMOTE balancing and tuned Random Forest and KNN models (about 81% test accuracy), deployed as a Flask web app.',tags:['Python','Machine Learning','Flask'],img:'cover-credit-score.jpg',pdf:'credit-score-classification-report.pdf',repo:'CREDIT-SCORE-CLASSIFICATION'},
+{t:'Statistical Analysis of Stroke Patients',d:'Master of Statistics project using SPSS. Factor analysis (principal components) reduced 10 variables to 3 factors and identified age, hypertension, heart disease and glucose level among major stroke risk factors.',tags:['SPSS','Factor Analysis','Healthcare'],img:'cover-stroke.jpg',pdf:'stroke-patients-spss-project.pdf',repo:'STATISTICAL-ANALYSIS-OF-STROKE-PATIENTS-SPSS-'},
+{t:'Health &amp; Lifestyle Data Analysis',d:'Logistic regression model that predicts whether a person is at risk of disease from health and demographic features, with data cleaning, EDA and visualisation (75% prediction accuracy).',tags:['Python','Logistic Regression','EDA'],img:'cover-health.jpg',repo:'Health-and-lifestyle-Data-Analysis'},
+{t:'SQL Assignment',d:'MySQL assignment covering database and table creation, inserts, joins and analytical queries.',tags:['MySQL','SQL'],img:'cover-sql.jpg',repo:'SQL-Assignment'}];
+document.getElementById('pg').innerHTML=P.map(p=>`<div class="card proj"><div class="thumb">${p.img?`<img src="${p.img}" alt="${p.t}" loading="lazy">`:`<span style="color:var(--accent)">${ic[p.icon]}</span>`}</div><div class="pb"><h3>${p.t}</h3><div class="chips">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div><p>${p.d}</p><div class="l">${p.pdf?`<a href="${p.pdf}" target="_blank">View PDF</a>`:''}<a href="${gh(p.repo)}" target="_blank" rel="noopener">GitHub</a></div></div></div>`).join('');
+const r=document.documentElement,s=localStorage.getItem('th');if(s)r.dataset.theme=s;
+document.getElementById('tg').onclick=()=>{const n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;try{localStorage.setItem('th',n)}catch(e){}};
+</script></body></html>
